@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -199,16 +199,6 @@
     "toely": {
       "symbol": "8035.T",
       "currency": "JPY",
-      "latest": {
-        "date": "2026-10-30",
-        "fiscalQuarter": 2,
-        "fiscalYear": 2027,
-        "epsActual": 166.13,
-        "epsEstimate": 110.5607,
-        "revenueActual": 1667455000000,
-        "revenueEstimate": 1608271884000,
-        "status": "Beat"
-      },
       "next": {
         "date": "2027-02-05",
         "hour": null
