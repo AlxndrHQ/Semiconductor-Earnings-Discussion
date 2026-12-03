@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -265,16 +265,6 @@
     "pltr": {
       "symbol": "PLTR",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-02",
-        "fiscalQuarter": 3,
-        "fiscalYear": 2026,
-        "epsActual": 0.44,
-        "epsEstimate": 0.4182,
-        "revenueActual": 2313411000,
-        "revenueEstimate": 2226152254,
-        "status": "Beat"
-      },
       "next": {
         "date": "2027-02-01",
         "hour": "amc"
@@ -291,8 +281,18 @@
     "snow": {
       "symbol": "SNOW",
       "currency": "USD",
+      "latest": {
+        "date": "2026-12-02",
+        "fiscalQuarter": 3,
+        "fiscalYear": 2027,
+        "epsActual": 0.57,
+        "epsEstimate": 0.6087,
+        "revenueActual": 1735380000,
+        "revenueEstimate": 1685817056,
+        "status": "Miss"
+      },
       "next": {
-        "date": "2026-12-03",
+        "date": "2027-02-23",
         "hour": "amc"
       }
     },
@@ -343,16 +343,6 @@
     "wmb": {
       "symbol": "WMB",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-02",
-        "fiscalQuarter": 3,
-        "fiscalYear": 2026,
-        "epsActual": 0.51,
-        "epsEstimate": 0.5516,
-        "revenueActual": 3223000000,
-        "revenueEstimate": 2922083772,
-        "status": "Miss"
-      },
       "next": {
         "date": "2027-02-08",
         "hour": "amc"
@@ -413,16 +403,6 @@
     "lite": {
       "symbol": "LITE",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-02",
-        "fiscalQuarter": 1,
-        "fiscalYear": 2027,
-        "epsActual": 4.57,
-        "epsEstimate": 4.2737,
-        "revenueActual": 1262600000,
-        "revenueEstimate": 1274478117,
-        "status": "Beat"
-      },
       "next": {
         "date": "2027-02-01",
         "hour": "amc"
@@ -431,16 +411,6 @@
     "fn": {
       "symbol": "FN",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-02",
-        "fiscalQuarter": 1,
-        "fiscalYear": 2027,
-        "epsActual": 4.34,
-        "epsEstimate": 4.3207,
-        "revenueActual": 1474459000,
-        "revenueEstimate": 1444812487,
-        "status": "Meet"
-      },
       "next": {
         "date": "2027-02-01",
         "hour": null
