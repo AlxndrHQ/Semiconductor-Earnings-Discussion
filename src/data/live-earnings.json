@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -47,16 +47,6 @@
     "amd": {
       "symbol": "AMD",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-03",
-        "fiscalQuarter": 3,
-        "fiscalYear": 2026,
-        "epsActual": 2.09,
-        "epsEstimate": 1.9704,
-        "revenueActual": 13377000000,
-        "revenueEstimate": 13224822708,
-        "status": "Beat"
-      },
       "next": {
         "date": "2027-02-01",
         "hour": "amc"
@@ -317,16 +307,6 @@
     "et": {
       "symbol": "ET",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-03",
-        "fiscalQuarter": 3,
-        "fiscalYear": 2026,
-        "epsActual": 0.33,
-        "epsEstimate": 0.4151,
-        "revenueActual": 37103000000,
-        "revenueEstimate": 32555747660,
-        "status": "Miss"
-      },
       "next": {
         "date": "2027-02-15",
         "hour": "amc"
