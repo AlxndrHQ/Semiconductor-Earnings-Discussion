@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -63,16 +63,6 @@
     "qcom": {
       "symbol": "QCOM",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-04",
-        "fiscalQuarter": 4,
-        "fiscalYear": 2026,
-        "epsActual": 2.17,
-        "epsEstimate": 2.2012,
-        "revenueActual": 10442000000,
-        "revenueEstimate": 10313547715,
-        "status": "Meet"
-      },
       "next": {
         "date": "2027-02-02",
         "hour": null
@@ -365,16 +355,6 @@
     "cohr": {
       "symbol": "COHR",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-04",
-        "fiscalQuarter": 1,
-        "fiscalYear": 2027,
-        "epsActual": 2.09,
-        "epsEstimate": 2.0134,
-        "revenueActual": 2370300000,
-        "revenueEstimate": 2355866623,
-        "status": "Beat"
-      },
       "next": {
         "date": "2027-02-02",
         "hour": null
@@ -399,16 +379,6 @@
     "viav": {
       "symbol": "VIAV",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-04",
-        "fiscalQuarter": 1,
-        "fiscalYear": 2027,
-        "epsActual": 0.47,
-        "epsEstimate": 0.4153,
-        "revenueActual": 469300000,
-        "revenueEstimate": 464164117,
-        "status": "Beat"
-      },
       "next": {
         "date": "2027-01-26",
         "hour": null
