@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -321,16 +321,6 @@
     "trgp": {
       "symbol": "TRGP",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-05",
-        "fiscalQuarter": 3,
-        "fiscalYear": 2026,
-        "epsActual": 3.04,
-        "epsEstimate": 2.8039,
-        "revenueActual": 5598600000,
-        "revenueEstimate": 4862983824,
-        "status": "Beat"
-      },
       "next": {
         "date": "2027-02-17",
         "hour": "amc"
