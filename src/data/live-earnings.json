@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -279,16 +279,6 @@
     "enb": {
       "symbol": "ENB.TO",
       "currency": "CAD",
-      "latest": {
-        "date": "2026-11-06",
-        "fiscalQuarter": 3,
-        "fiscalYear": 2026,
-        "epsActual": 0.49,
-        "epsEstimate": 0.4994,
-        "revenueActual": 21077000000,
-        "revenueEstimate": 16513961570,
-        "status": "Meet"
-      },
       "next": {
         "date": "2027-02-11",
         "hour": "amc"
