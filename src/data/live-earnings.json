@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -31,9 +31,19 @@
     "avgo": {
       "symbol": "AVGO",
       "currency": "USD",
-      "next": {
+      "latest": {
         "date": "2026-12-09",
-        "hour": "amc"
+        "fiscalQuarter": 4,
+        "fiscalYear": 2026,
+        "epsActual": 3.91,
+        "epsEstimate": 3.8908,
+        "revenueActual": 35442000000,
+        "revenueEstimate": 35587977826,
+        "status": "Meet"
+      },
+      "next": {
+        "date": "2027-03-02",
+        "hour": null
       }
     },
     "intc": {
