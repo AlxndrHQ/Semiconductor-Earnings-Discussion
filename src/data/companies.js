@@ -137,22 +137,22 @@ export const COMPANIES = [
       { to: 'nvda', label: 'networking complement (Tomahawk switch)' },
     ],
     earnings: {
-      period: 'FQ3 2026',
-      periodEnd: '2026-08-02',
-      reportedOn: '2026-09-02',
+      period: 'FQ4 2026',
+      periodEnd: '2026-11-01',
+      reportedOn: '2026-12-09',
       status: 'Beat',
-      statusBasis: 'Revenue $29.59B vs $29.36B and adjusted EPS $3.32 vs $3.24, LSEG consensus via CNBC.',
-      guidance: 'FQ4 2026 revenue of about $34.8B, up 93% YoY, including AI semiconductor revenue of about $21.7B, with non-GAAP operating income near 66% of revenue.',
+      statusBasis: 'Revenue $35.44B vs $34.88B and adjusted EPS $3.91 vs $3.81, LSEG consensus via StockAnalysis (other outlets cite $34.9B and $3.83; beat on both either way).',
+      guidance: 'FQ1 2027 revenue of about $38.7B, up 100% YoY and above the $37.21B LSEG consensus, including AI semiconductor revenue of about $26.0B, with non-GAAP operating income near 66% of revenue.',
       breakdown: [
-        'Revenue $29.6B, up 86% YoY',
-        'AI semiconductor revenue $16.7B, up 221% YoY and 54% QoQ',
-        'Semiconductor solutions $20.8B, up 127%; infrastructure software $8.8B, up 29%',
-        'Non-GAAP operating income $20.1B; non-GAAP EPS $3.32, GAAP $2.68',
+        'Revenue $35.4B, up 97% YoY; FY2026 revenue $106.5B, up 67%',
+        'AI semiconductor revenue $22.3B, up 245% YoY, above the $21.7B guide and $21.3B StreetAccount estimate',
+        'Semiconductor solutions $26.5B, up 140% (75% of revenue); infrastructure software $8.9B, up 28%',
+        'Non-GAAP EPS $3.91, GAAP $3.22; free cash flow $13.3B; dividend raised 11% to $0.72 and $20B buyback authorized',
       ],
       sources: [
-        { label: 'Broadcom FQ3 release (8-K)', url: 'https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm', date: '2026-09-02' },
-        { label: 'CNBC Broadcom FQ3 (LSEG)', url: 'https://www.cnbc.com/2026/09/02/broadcom-avgo-q3-earnings-report-2026.html', date: '2026-09-02' },
-        { label: 'FQ3 call transcript', url: 'https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q3-2026-estimates-as-ai-sales-surge-93CH-4886849', date: '2026-09-02' },
+        { label: 'Broadcom FQ4 2026 release (8-K)', url: 'https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm', date: '2026-12-09' },
+        { label: 'StockAnalysis: beat vs LSEG consensus', url: 'https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/', date: '2026-12-09' },
+        { label: 'Constellation Research: FQ4 call commentary', url: 'https://www.constellationr.com/insights/news/broadcom-q4-shines-chip-revenue-surges-254', date: '2026-12-09' },
       ],
     },
     ir: {
@@ -2176,7 +2176,7 @@ export const NEXT_EARNINGS = {
   // Logic
   nvda:  '2027-02-23',
   tsm:   '2027-01-14',
-  avgo:  '2026-12-09',
+  avgo:  '2027-03-02',
   intc:  '2027-01-21',
   amd:   '2027-02-02',
   txn:   '2027-01-26',
@@ -2205,7 +2205,7 @@ export const NEXT_EARNINGS = {
   amzn:  '2027-02-04',
   meta:  '2027-01-27',
   pltr:  '2027-02-01',
-  orcl:  '2026-12-10',
+  orcl:  '2026-12-14',
   snow:  '2027-02-23',
   // Energy
   enb:   '2027-02-12',
@@ -2222,4 +2222,4 @@ export const NEXT_EARNINGS = {
   viav:  '2027-02-03',
 };
 
-export const EARNINGS_DATE_CONFIRMED = new Set(['avgo', 'mu', 'toely']);
+export const EARNINGS_DATE_CONFIRMED = new Set(['mu', 'toely', 'orcl', 'kmi']);
