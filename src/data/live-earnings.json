@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -36,9 +36,9 @@
         "fiscalQuarter": 4,
         "fiscalYear": 2026,
         "epsActual": 3.91,
-        "epsEstimate": 3.8908,
+        "epsEstimate": 3.8886,
         "revenueActual": 35442000000,
-        "revenueEstimate": 35587977826,
+        "revenueEstimate": 35575289567,
         "status": "Meet"
       },
       "next": {
@@ -165,16 +165,6 @@
     "amat": {
       "symbol": "AMAT",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-12",
-        "fiscalQuarter": 4,
-        "fiscalYear": 2026,
-        "epsActual": 4.16,
-        "epsEstimate": 4.1345,
-        "revenueActual": 10409000000,
-        "revenueEstimate": 10504570449,
-        "status": "Meet"
-      },
       "next": {
         "date": "2027-02-10",
         "hour": null
@@ -277,7 +267,7 @@
         "fiscalYear": 2027,
         "epsActual": 0.57,
         "epsEstimate": 0.6087,
-        "revenueActual": 1735380000,
+        "revenueActual": 1735375000,
         "revenueEstimate": 1685817056,
         "status": "Miss"
       },
