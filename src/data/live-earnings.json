@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -253,9 +253,19 @@
     "orcl": {
       "symbol": "ORCL",
       "currency": "USD",
-      "next": {
+      "latest": {
         "date": "2026-12-14",
-        "hour": "amc"
+        "fiscalQuarter": 2,
+        "fiscalYear": 2027,
+        "epsActual": 2.04,
+        "epsEstimate": 1.9322,
+        "revenueActual": 22089000000,
+        "revenueEstimate": 21741804991,
+        "status": "Beat"
+      },
+      "next": {
+        "date": "2027-03-08",
+        "hour": null
       }
     },
     "snow": {
