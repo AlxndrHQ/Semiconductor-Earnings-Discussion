@@ -1,20 +1,10 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-18",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
       "symbol": "NVDA",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-17",
-        "fiscalQuarter": 3,
-        "fiscalYear": 2027,
-        "epsActual": 2.68,
-        "epsEstimate": 2.5252,
-        "revenueActual": 115844000000,
-        "revenueEstimate": 111294878734,
-        "status": "Beat"
-      },
       "next": {
         "date": "2027-02-23",
         "hour": "amc"
@@ -117,9 +107,19 @@
     "mu": {
       "symbol": "MU",
       "currency": "USD",
-      "next": {
+      "latest": {
         "date": "2026-12-17",
-        "hour": "amc"
+        "fiscalQuarter": 1,
+        "fiscalYear": 2027,
+        "epsActual": 39.93,
+        "epsEstimate": 39.3884,
+        "revenueActual": 63613000000,
+        "revenueEstimate": 63849053984,
+        "status": "Meet"
+      },
+      "next": {
+        "date": "2027-03-16",
+        "hour": null
       }
     },
     "ssnlf": {
