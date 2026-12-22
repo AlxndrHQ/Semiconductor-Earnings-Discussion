@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-22",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -100,7 +100,7 @@
         "status": "Meet"
       },
       "next": {
-        "date": "2027-03-04",
+        "date": "2027-03-03",
         "hour": "amc"
       }
     },
@@ -112,9 +112,9 @@
         "fiscalQuarter": 1,
         "fiscalYear": 2027,
         "epsActual": 39.93,
-        "epsEstimate": 39.3884,
+        "epsEstimate": 39.4917,
         "revenueActual": 63613000000,
-        "revenueEstimate": 63849053984,
+        "revenueEstimate": 63982613290,
         "status": "Meet"
       },
       "next": {
@@ -338,7 +338,7 @@
       "symbol": "KMI",
       "currency": "USD",
       "next": {
-        "date": "2027-01-19",
+        "date": "2027-01-20",
         "hour": "amc"
       }
     },
