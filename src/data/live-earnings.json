@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-25",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -71,16 +71,6 @@
     "adi": {
       "symbol": "ADI",
       "currency": "USD",
-      "latest": {
-        "date": "2026-11-24",
-        "fiscalQuarter": 4,
-        "fiscalYear": 2026,
-        "epsActual": 4.06,
-        "epsEstimate": 3.9221,
-        "revenueActual": 4373420000,
-        "revenueEstimate": 4364793608,
-        "status": "Beat"
-      },
       "next": {
         "date": "2027-02-16",
         "hour": null
