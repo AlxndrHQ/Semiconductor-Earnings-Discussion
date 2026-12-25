@@ -2218,4 +2218,4 @@ export const NEXT_EARNINGS = {
   viav:  '2027-02-03',
 };
 
-export const EARNINGS_DATE_CONFIRMED = new Set(['toely', 'kmi']);
+export const EARNINGS_DATE_CONFIRMED = new Set(['tsm', 'toely', 'kmi']);
