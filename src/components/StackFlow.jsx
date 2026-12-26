@@ -80,7 +80,7 @@ export default function StackFlow() {
     <div className="hairline rounded-sm border p-4 md:p-6">
       <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <div className="label">Flow · Power → Compute</div>
-        <a className="label underline underline-offset-2" href="https://alxndrhq.github.io/wealth-master-repo/power-and-compute/">
+        <a className="label underline underline-offset-2" href="https://alxndrhq.github.io/power-and-compute/">
           Data centers &amp; the grid →
         </a>
       </div>
