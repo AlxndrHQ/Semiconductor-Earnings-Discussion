@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2027-01-01",
   "source": "Finnhub earnings calendar",
   "companies": {
     "nvda": {
@@ -79,16 +79,6 @@
     "mrvl": {
       "symbol": "MRVL",
       "currency": "USD",
-      "latest": {
-        "date": "2026-12-01",
-        "fiscalQuarter": 3,
-        "fiscalYear": 2027,
-        "epsActual": 1.11,
-        "epsEstimate": 1.1133,
-        "revenueActual": 3155200000,
-        "revenueEstimate": 3220033175,
-        "status": "Meet"
-      },
       "next": {
         "date": "2027-03-03",
         "hour": "amc"
