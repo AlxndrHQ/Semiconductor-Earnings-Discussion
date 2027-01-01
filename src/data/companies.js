@@ -2186,7 +2186,7 @@ export const NEXT_EARNINGS = {
   wdc:   '2027-01-28',
   stx:   '2027-01-26',
   sndk:  '2027-01-28',
-  nanya: '2027-01-18',
+  nanya: '2027-01-13',
   // Equipment & Lithography
   asml:  '2027-01-27',
   amat:  '2027-02-12',
@@ -2218,4 +2218,4 @@ export const NEXT_EARNINGS = {
   viav:  '2027-02-03',
 };
 
-export const EARNINGS_DATE_CONFIRMED = new Set(['tsm', 'toely', 'kmi']);
+export const EARNINGS_DATE_CONFIRMED = new Set(['tsm', 'toely', 'kmi', 'nanya', 'gev']);
